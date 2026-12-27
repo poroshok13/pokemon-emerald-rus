@@ -2,3 +2,4 @@
 !.gitignore
 !pokemon_emerald_rus.gba
 !lua/
+!lua/**
